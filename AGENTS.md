@@ -12,6 +12,14 @@
 - Use `github:yeet` only when the user explicitly wants to publish local changes; confirm scope before staging, committing, pushing, or opening a draft PR.
 - Prefer GitHub connector tools for structured PR and issue data. Use local `gh` only for gaps such as Actions logs, branch PR discovery, or publish flow steps.
 
+## Efficient Codex Prompts For GitHub
+
+- Repository or PR triage: "Use GitHub to summarize only what needs action in this repo/PR."
+- Review comments: "List unresolved actionable review comments only, group duplicates, then fix the selected items."
+- CI failures: "Inspect failing GitHub Actions checks, summarize the root cause first, and wait before editing."
+- Publishing: "Confirm the changed files, commit only the intended scope, push, and open a draft PR if needed."
+- Avoid broad repo searches unless the repo, PR, issue, or failing check cannot be resolved from local context.
+
 ## Local Environment Notes
 
 - This workspace is currently an empty Git repository unless project files are added later.
