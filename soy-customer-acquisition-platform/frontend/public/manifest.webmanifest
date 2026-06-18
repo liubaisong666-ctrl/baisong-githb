@@ -1,0 +1,19 @@
+{
+  "name": "SoyMaster AI 大豆获客",
+  "short_name": "SoyMaster",
+  "description": "大豆行业 AI 自动获客销售系统",
+  "start_url": "/dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8f6f0",
+  "theme_color": "#25613f",
+  "icons": [
+    {
+      "src": "/icons/soymaster-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

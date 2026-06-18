@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 42 27% 97%;
+  --foreground: 220 24% 14%;
+  --muted: 44 24% 92%;
+  --muted-foreground: 220 10% 38%;
+  --border: 37 20% 82%;
+  --primary: 149 48% 28%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 39 87% 51%;
+  --accent-foreground: 220 24% 14%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

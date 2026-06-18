@@ -1,0 +1,36 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Databases and business data exports
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.xls
+*.csv
+
+# Dependencies and generated output
+node_modules/
+.venv/
+venv/
+dist/
+build/
+.next/
+.turbo/
+coverage/
+__pycache__/
+.pytest_cache/
+deploy/
+outputs/
+*.tsbuildinfo
+
+# Runtime logs and local tools
+*.log
+*.err.log
+*.out.log
+*.pid
+*.job
+cloudflared.exe

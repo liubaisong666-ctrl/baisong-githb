@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+data/soy_inventory.db
+data/exports/
+data/*.log
+data/uploads/*
+!data/uploads/.gitkeep
+npm-debug.log*
